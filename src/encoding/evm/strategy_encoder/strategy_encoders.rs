@@ -108,7 +108,7 @@ impl StrategyEncoder for SingleSwapStrategyEncoder {
         let min_amount_out = get_min_amount_for_solution(solution.clone());
 
         let (mut unwrap, mut wrap) = (false, false);
-        if let Some(action) = solution.native_action.clone() {
+        if let Some(ref action) = solution.native_action {
             match action {
                 NativeAction::Wrap => wrap = true,
                 NativeAction::Unwrap => unwrap = true,

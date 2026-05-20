@@ -60,7 +60,7 @@ pub fn encode_input(selector: &str, mut encoded_args: Vec<u8>) -> Vec<u8> {
 pub fn percentage_to_uint24(decimal: f64) -> U24 {
     const MAX_UINT24: u32 = 16_777_215; // 2^24 - 1
 
-    let scaled = (decimal / 1.0) * (MAX_UINT24 as f64);
+    let scaled = decimal * (MAX_UINT24 as f64);
     U24::from(scaled.round())
 }
 
