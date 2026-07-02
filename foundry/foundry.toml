@@ -24,3 +24,5 @@ mainnet = "${RPC_URL}"
 
 [fmt]
 line_length = 80
+[profile.ci]
+ffi = true

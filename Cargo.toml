@@ -1,7 +1,7 @@
 [package]
 name = "tycho-execution"
 version = "1.0.0"
-edition = "2021"
+edition = "2021" # stable
 description = "Provides tools for encoding and executing swaps against Tycho router and protocol executors."
 repository = "https://github.com/propeller-heads/tycho-execution"
 homepage = "https://www.propellerheads.xyz/tycho"
